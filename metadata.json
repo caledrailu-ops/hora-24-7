@@ -1,0 +1,8 @@
+{
+  "name": "HORA DE 24/7",
+  "description": "Canal y plataforma de televisión online las 24 horas, los 7 días de la semana con transmisión continua, sintonizador de canales y panel de control administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
