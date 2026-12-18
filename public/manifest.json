@@ -1,0 +1,25 @@
+{
+  "name": "HORA DE 24/7 - Televisión Online",
+  "short_name": "HORA 24/7",
+  "description": "Canal y plataforma de televisión online continua las 24 horas, los 7 días de la semana con soporte para Smart TVs y Android TV.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05070a",
+  "theme_color": "#05070a",
+  "categories": ["entertainment", "tv", "multimedia"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='36' fill='%230284c7'/><path d='M60 48h72a12 12 0 0 1 12 12v64a12 12 0 0 1-12 12H60a12 12 0 0 1-12-12V60a12 12 0 0 1 12-12zm24 96h24m-12-12v12' stroke='%23fff' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' fill='none'/><polygon points='86,76 116,92 86,108' fill='%23fff'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='96' fill='%230284c7'/><path d='M160 128h192a32 32 0 0 1 32 32v160a32 32 0 0 1-32 32H160a32 32 0 0 1-32-32V160a32 32 0 0 1 32-32zm64 256h64m-32-32v32' stroke='%23fff' stroke-width='24' stroke-linecap='round' stroke-linejoin='round' fill='none'/><polygon points='224,208 304,248 224,288' fill='%23fff'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

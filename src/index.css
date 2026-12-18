@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #05070a;
+    color: #f1f5f9;
+    user-select: none;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'Space Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom TV broadcast styles */
+.tv-screen-glow {
+  box-shadow: 0 0 50px -10px rgba(14, 165, 233, 0.15);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* TV & Android TV Overscan Safe Area */
+:root {
+  --tv-safe-top: max(16px, env(safe-area-inset-top));
+  --tv-safe-bottom: max(16px, env(safe-area-inset-bottom));
+  --tv-safe-left: max(16px, env(safe-area-inset-left));
+  --tv-safe-right: max(16px, env(safe-area-inset-right));
+}
+
+@media (min-width: 960px) and (orientation: landscape) {
+  :root {
+    --tv-safe-top: max(24px, env(safe-area-inset-top));
+    --tv-safe-bottom: max(24px, env(safe-area-inset-bottom));
+    --tv-safe-left: max(32px, env(safe-area-inset-left));
+    --tv-safe-right: max(32px, env(safe-area-inset-right));
+  }
+}
+
+/* TV Remote D-Pad Focus Ring for Android TV */
+button:focus-visible, 
+[role="button"]:focus-visible, 
+.tv-focusable:focus,
+.tv-focusable:focus-visible {
+  outline: 3px solid #38bdf8 !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.6) !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
