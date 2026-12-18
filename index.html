@@ -24,9 +24,37 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    <!-- Publicidad Google AdSense (Parte Inferior) -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5535287413580240"
-     crossorigin="anonymous"></script>
+    <!-- Barra de anuncio inferior inteligente (320x50 en móvil / 728x90 en Smart TV y PC) -->
+    <div id="ad-bar-container" style="position: fixed; bottom: 0; left: 0; width: 100%; background: rgba(0, 0, 0, 0.88); display: flex; justify-content: center; align-items: center; z-index: 9999; padding: 3px 0; border-top: 1px solid rgba(255,255,255,0.12);">
+      <div id="ad-slot"></div>
+    </div>
+
+    <script>
+      (function() {
+        var slot = document.getElementById('ad-slot');
+        var isDesktopOrTV = window.innerWidth >= 740;
+        
+        window.atOptions = isDesktopOrTV ? {
+          'key' : '050b221bb49a3d92afce845a12068936',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        } : {
+          'key' : '9ac5bf5d9b4e1b78a69615fe62d77ef3',
+          'format' : 'iframe',
+          'height' : 50,
+          'width' : 320,
+          'params' : {}
+        };
+
+        var s = document.createElement('script');
+        s.type = 'text/javascript';
+        s.setAttribute('data-cfasync', 'false');
+        s.src = 'https://bancadeltempoidea.org/22/' + window.atOptions.key;
+        slot.appendChild(s);
+      })();
+    </script>
   </body>
 </html>
 
